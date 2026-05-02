@@ -1,0 +1,14 @@
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\controller\BookController.java
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\exception\DuplicateEntryException.java
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\service\BookServiceImpl.java
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\service\AuthorService.java
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\repository\AuthorRepository.java
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\service\BookService.java
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\entity\Author.java
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\service\AuthorServiceImpl.java
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\repository\BookRepository.java
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\entity\Book.java
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\controller\HomeController.java
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\LibraryApplication.java
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\controller\AuthorController.java
+C:\Users\nidam\Downloads\LibraryManagement_fixed\LibraryManagement\src\main\java\com\library\dto\BookAuthorDTO.java

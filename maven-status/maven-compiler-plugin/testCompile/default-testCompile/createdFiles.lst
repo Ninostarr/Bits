@@ -1,0 +1,4 @@
+com\library\repository\AuthorRepositoryTest.class
+com\library\repository\BookRepositoryTest.class
+com\library\service\AuthorServiceImplTest.class
+com\library\service\BookServiceImplTest.class
